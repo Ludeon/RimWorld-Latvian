@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- WITab titles -->
+  <!-- EN: Terrain -->
+  <TabTerrain>Apvidus</TabTerrain>
+  <!-- EN: Planet -->
+  <TabPlanet>Planēta</TabPlanet>
+  <!-- EN: Feeding -->
+  <TabCaravanFeeding>TODO</TabCaravanFeeding>
+  <!-- EN: Social -->
+  <TabCaravanSocial>Sociāli</TabCaravanSocial>
+  <!-- EN: Health -->
+  <TabCaravanHealth>Veselība</TabCaravanHealth>
+  <!-- EN: Needs -->
+  <TabCaravanNeeds>Vēlmes</TabCaravanNeeds>
+  <!-- EN: Gear -->
+  <TabCaravanGear>Ekipējums</TabCaravanGear>
+  <!-- EN: Items -->
+  <TabCaravanItems>Priekšmeti</TabCaravanItems>
+  
+  <!-- Misc -->
+  <!-- EN: Abandon {{0}}x {0} -->
+  <AbandonSliderText>Atstāt {{0}}x {0}</AbandonSliderText>
+  <!-- EN: Do you really want to abandon {0}?\n\nAbandoned items vanish and can never be recovered. -->
+  <ConfirmAbandonItemDialog>Vai tu patiešām vēlies atstāt {0}?\n\nAtstātie priekšmeti izgaist un tos vairs nekad nevarēs atgūt.</ConfirmAbandonItemDialog>
+  <!-- EN: Abandon -->
+  <AbandonTip>Atstāt</AbandonTip>
+  <!-- EN: Banish -->
+  <BanishTip>TODO</BanishTip>
+  <!-- EN: Abandon specific count -->
+  <AbandonSpecificCountTip>Atstāt noteiktu daudzumu</AbandonSpecificCountTip>
+  <!-- EN: Abandon (all) -->
+  <AbandonAllTip>Atstāt (visu)</AbandonAllTip>
+  <!-- EN: Abandoned items vanish and can never be recovered. -->
+  <AbandonItemTipExtraText>Atstātie priekšmeti izgaist un tos vairs nekad nevarēs atgūt.</AbandonItemTipExtraText>
+  <!-- EN: {1_labelShort} will most likely die. -->
+  <BanishTipWillDie>TODO</BanishTipWillDie>
+  
+  <!-- Caravan inspect -->
+  <!-- EN: Colonists -->
+  <CaravanColonists>Kolonisti</CaravanColonists>
+  <!-- EN: Prisoners and animals -->
+  <CaravanPrisonersAndAnimals>Cietumnieki un dzīvnieki</CaravanPrisonersAndAnimals>
+  <!-- EN: Inventory -->
+  <CaravanItems>Inventārs</CaravanItems>
+  <!-- EN: Click to open a tab with more details. -->
+  <OpenSpecificTabButtonTip>Klikšķini, lai atvērtu jaunu cilni ar sīkāku informāciju.</OpenSpecificTabButtonTip>
+  <!-- EN: Prisoners -->
+  <CaravanPrisoners>Cietumnieki</CaravanPrisoners>
+  <!-- EN: Equippable items -->
+  <CaravanWeaponsAndApparel>Inventārs</CaravanWeaponsAndApparel>
+  <!-- EN: None capable -->
+  <NoneCapable>TODO</NoneCapable>
+  <!-- EN: Caravan not moving -->
+  <GainingJoyBecauseCaravanNotMoving>TODO</GainingJoyBecauseCaravanNotMoving>
+  
+  <!-- Caravan gear -->
+  <!-- EN: Drag to rearrange. -->
+  <DragToRearrange>Velc, lai mainītu secību.</DragToRearrange>
+
+  <!-- Caravan items -->
+  <!-- EN: Assign drug policies -->
+  <AssignDrugPolicies>TODO</AssignDrugPolicies>
+
+  <!-- Caravan health -->
+  <!-- EN: Whether this person or animal should be carried by other caravan members when sick.\n\nCarried caravan members can rest even if the caravan is moving, but they slow it down. -->
+  <BeCarriedIfSickTip>TODO</BeCarriedIfSickTip>
+  
+  <!-- Planet -->
+  <!-- EN: Seed -->
+  <PlanetSeed>Sēkla</PlanetSeed>
+  <!-- EN: Coverage -->
+  <PlanetCoverageShort>Pārklājums</PlanetCoverageShort>
+
+  <!-- UNUSED -->
+  <AbandonTipWillDie>{0} visdrīzākais nomirs.</AbandonTipWillDie>
+
+</LanguageData>

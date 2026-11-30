@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: d -->
+  <LetterDay>d</LetterDay>
+  <!-- EN: h -->
+  <LetterHour>h</LetterHour>
+  <!-- EN: m -->
+  <LetterMinute>m</LetterMinute>
+  <!-- EN: s -->
+  <LetterSecond>s</LetterSecond>
+  <!-- EN: y -->
+  <LetterYear>TODO</LetterYear>
+  
+  <!-- EN: AM -->
+  <AM>TODO</AM>
+  <!-- EN: PM -->
+  <PM>TODO</PM>
+
+  <!-- EN: days -->
+  <DaysLower>dienas</DaysLower>
+  <!-- EN: hours -->
+  <HoursLower>TODO</HoursLower>
+  <!-- EN: seconds -->
+  <SecondsLower>sekundes</SecondsLower>
+
+  <!-- EN: spring -->
+  <SeasonSpring>pavasaris</SeasonSpring>
+  <!-- EN: summer -->
+  <SeasonSummer>vasara</SeasonSummer>
+  <!-- EN: fall -->
+  <SeasonFall>rudens</SeasonFall>
+  <!-- EN: winter -->
+  <SeasonWinter>ziema</SeasonWinter>
+  <!-- EN: permanent summer -->
+  <SeasonPermanentSummer>TODO</SeasonPermanentSummer>
+  <!-- EN: permanent winter -->
+  <SeasonPermanentWinter>TODO</SeasonPermanentWinter>
+
+  <!-- EN: Aprimay -->
+  <QuadrumAprimay>TODO</QuadrumAprimay>
+  <!-- EN: Jugust -->
+  <QuadrumJugust>TODO</QuadrumJugust>
+  <!-- EN: Septober -->
+  <QuadrumSeptober>TODO</QuadrumSeptober>
+  <!-- EN: Decembary -->
+  <QuadrumDecembary>TODO</QuadrumDecembary>
+
+  <!-- EN: Apr -->
+  <QuadrumAprimay_Short>TODO</QuadrumAprimay_Short>
+  <!-- EN: Jug -->
+  <QuadrumJugust_Short>TODO</QuadrumJugust_Short>
+  <!-- EN: Sep -->
+  <QuadrumSeptober_Short>TODO</QuadrumSeptober_Short>
+  <!-- EN: Dec -->
+  <QuadrumDecembary_Short>TODO</QuadrumDecembary_Short>
+  
+  <!-- EN: Born: {0} -->
+  <Born>Dzimis: {0}</Born>
+  <!-- EN: Chronological age: {0} years, {1} quadrums, {2} days -->
+  <AgeChronological>Hronoloģiskais vecums: {0} gadi, {1} sezonas, {2} dienas</AgeChronological>
+  <!-- EN: Biological age: {0} years, {1} quadrums, {2} days -->
+  <AgeBiological>Bioloģiskais vecums: {0} gadi, {1} sezonas, {2} dienas</AgeBiological>
+
+  <!-- Date periods -->
+  <!-- EN: 1 year -->
+  <Period1Year>1 gads</Period1Year>
+  <!-- EN: {0} years -->
+  <PeriodYears>{0} gadi</PeriodYears>
+  <!-- EN: 1 quadrum -->
+  <Period1Quadrum>TODO</Period1Quadrum>
+  <!-- EN: {0} quadrums -->
+  <PeriodQuadrums>TODO</PeriodQuadrums>
+  <!-- EN: 1 day -->
+  <Period1Day>1 diena</Period1Day>
+  <!-- EN: {0} days -->
+  <PeriodDays>{0} dienas</PeriodDays>
+  <!-- EN: 1 hour -->
+  <Period1Hour>1 stunda</Period1Hour>
+  <!-- EN: {0} hours -->
+  <PeriodHours>{0} stundas</PeriodHours>
+  <!-- EN: 1 second -->
+  <Period1Second>TODO</Period1Second>
+  <!-- EN: {0} seconds -->
+  <PeriodSeconds>TODO</PeriodSeconds>
+
+  <!-- Misc -->
+  <!-- EN: Started -->
+  <Started>Sākās</Started>
+  <!-- EN: Lasted -->
+  <Lasted>Ilga</Lasted>
+  <!-- EN: occurred {0} ago -->
+  <OccurredTimeAgo>notika pirms {0}</OccurredTimeAgo>
+  <!-- EN: {0} ago -->
+  <TimeAgo>TODO</TimeAgo>
+  
+  <!-- UNUSED -->
+  <Period1Season>1 sezona</Period1Season>
+  <PeriodSeasons>{0} sezonas</PeriodSeasons>
+
+</LanguageData>
