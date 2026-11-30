@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: none -->
+  <WorkTagNone>Nav</WorkTagNone>
+  <!-- EN: intellectual -->
+  <WorkTagIntellectual>Itelektuāls</WorkTagIntellectual>
+  <!-- EN: dumb labor -->
+  <WorkTagManualDumb>Prasts darbs</WorkTagManualDumb>
+  <!-- EN: skilled labor -->
+  <WorkTagManualSkilled>Prasmīgs darbs</WorkTagManualSkilled>
+  <!-- EN: violent -->
+  <WorkTagViolent>Varmācīgs</WorkTagViolent>
+  <!-- EN: shooting -->
+  <WorkTagShooting>TODO</WorkTagShooting>
+  <!-- EN: caring -->
+  <WorkTagCaring>Rūpīgs</WorkTagCaring>
+  <!-- EN: social -->
+  <WorkTagSocial>Sociāls</WorkTagSocial>
+  <!-- EN: animals -->
+  <WorkTagAnimals>Dzīvnieki</WorkTagAnimals>
+  <!-- EN: artistic -->
+  <WorkTagArtistic>Māksliniecisks</WorkTagArtistic>
+  <!-- EN: crafting -->
+  <WorkTagCrafting>Amatniecība</WorkTagCrafting>
+  <!-- EN: cooking -->
+  <WorkTagCooking>Pavārmaksla</WorkTagCooking>
+  <!-- EN: firefighting -->
+  <WorkTagFirefighting>Ugunsdzēšana</WorkTagFirefighting>
+  <!-- EN: cleaning -->
+  <WorkTagCleaning>Tīrīšana</WorkTagCleaning>
+  <!-- EN: hauling -->
+  <WorkTagHauling>Nešana</WorkTagHauling>
+  <!-- EN: plant work -->
+  <WorkTagPlantWork>Dārzniecība</WorkTagPlantWork>
+  <!-- EN: mining -->
+  <WorkTagMining>Kalnrūpniecība</WorkTagMining>
+  <!-- EN: hunting -->
+  <WorkTagHunting>TODO</WorkTagHunting>
+  <!-- EN: constructing -->
+  <WorkTagConstructing>TODO</WorkTagConstructing>
+  <!-- EN: commoner work -->
+  <WorkTagCommoner>TODO</WorkTagCommoner>
+  <!-- EN: all work -->
+  <WorkTagAllWork>TODO</WorkTagAllWork>
+
+  <!-- UNUSED -->
+  <WorkTagScary>Biedējošs</WorkTagScary>
+
+</LanguageData>

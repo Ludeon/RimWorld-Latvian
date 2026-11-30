@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageInfo>
+  <friendlyNameNative>Latviešu</friendlyNameNative>
+  <friendlyNameEnglish>Latvian</friendlyNameEnglish>
+  <canBeTiny>true</canBeTiny>
+  <credits>
+    <li Class="CreditRecord_Role">
+      <roleKey>Credit_Translator</roleKey>
+      <creditee>Nils 'Deele'</creditee>
+    </li>
+  </credits>
+  <languageWorkerClass>LanguageWorker_English</languageWorkerClass>
+</LanguageInfo>

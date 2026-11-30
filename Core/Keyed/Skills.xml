@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: Level -->
+  <Level>Līmenis</Level>
+  <!-- EN: skill level -->
+  <SkillLevel>TODO</SkillLevel>
+  <!-- EN: Progress to next learned level -->
+  <ProgressToNextLevel>Progress līdz nākošajam līmenim</ProgressToNextLevel>
+  <!-- EN: Experience -->
+  <Experience>Pieredze</Experience>
+  <!-- EN: Passion -->
+  <Passion>Kaisle</Passion>
+  <!-- EN: No passion -->
+  <PassionNone>nav (iemācās x{0})</PassionNone>
+  <!-- EN: Passion -->
+  <PassionMinor>ieinteresēta (iemācās x{0}, gūst prieku)</PassionMinor>
+  <!-- EN: Burning passion -->
+  <PassionMajor>dedzīga (iemācās x{0}, gūst prieku 2x)</PassionMajor>
+  <!-- EN: Learning speed -->
+  <LearningSpeed>TODO</LearningSpeed>
+  <!-- EN: Learned max today ({0}/{1}, further learning multiplied by {2}) -->
+  <LearnedMaxToday>Šodien ir maksimāli apgūts ({0}/{1}, turpmāk mācības reizinātas ar {2})</LearnedMaxToday>
+  <!-- EN: Children learn skills by watching adults work and by taking lessons at a lesson desk. -->
+  <ChildrenLearn>TODO</ChildrenLearn>
+  <!-- EN: Effects at level {0} -->
+  <EffectsAtLevel>Efekti {0} līmenī</EffectsAtLevel>
+  <!-- EN: MAX -->
+  <SkillMax>MAKS</SkillMax>
+  <!-- EN: Learned level -->
+  <LearnedLevel>TODO</LearnedLevel>
+  <!-- EN: Negative level adjusted to zero. -->
+  <NegativeLevelAdjustedToZero>TODO</NegativeLevelAdjustedToZero>
+  <!-- EN: Level capped at {0}. -->
+  <LevelCappedAtMax>TODO</LevelCappedAtMax>
+  <!-- EN: {GENE_label} gene -->
+  <GeneLabelWithDesc>TODO</GeneLabelWithDesc>
+  <!-- EN: {TRAITLABEL} trait -->
+  <TraitLabelWithDesc>TODO</TraitLabelWithDesc>
+
+  <!-- EN: Barely heard of it -->
+  <Skill0>Nav par to dzirdējis</Skill0>
+  <!-- EN: Utter beginner -->
+  <Skill1>Pilnīgs iesācējs</Skill1>
+  <!-- EN: Beginner -->
+  <Skill2>Iesācējs</Skill2>
+  <!-- EN: Basic familiarity -->
+  <Skill3>Pamatzināšanas</Skill3>
+  <!-- EN: Some familiarity -->
+  <Skill4>Amatieris</Skill4>
+  <!-- EN: Significant familiarity -->
+  <Skill5>Prasmīgs amatieris</Skill5>
+  <!-- EN: Capable amateur -->
+  <Skill6>Speciālists</Skill6>
+  <!-- EN: Weak professional -->
+  <Skill7>Prasmīgs speciālists</Skill7>
+  <!-- EN: Employable professional -->
+  <Skill8>Profesionālis</Skill8>
+  <!-- EN: Solid professional -->
+  <Skill9>Prasmīgs profesionālis</Skill9>
+  <!-- EN: Skilled professional -->
+  <Skill10>Eksperts</Skill10>
+  <!-- EN: Very skilled professional -->
+  <Skill11>Spēcīgs eksperts</Skill11>
+  <!-- EN: Expert -->
+  <Skill12>Ļoti spēcīgs eksperts</Skill12>
+  <!-- EN: Strong expert -->
+  <Skill13>Meistars</Skill13>
+  <!-- EN: Master -->
+  <Skill14>Spēcīgs meistars</Skill14>
+  <!-- EN: Strong master -->
+  <Skill15>Vispasaules meistars</Skill15>
+  <!-- EN: Region-known master -->
+  <Skill16>Visuma meistars</Skill16>
+  <!-- EN: Region-leading master -->
+  <Skill17>Godāts meistars</Skill17>
+  <!-- EN: Planet-known master -->
+  <Skill18>Sapņotājs</Skill18>
+  <!-- EN: Planet-leading master -->
+  <Skill19>Leģenda</Skill19>
+  <!-- EN: Legendary master -->
+  <Skill20>Dievišķīgs</Skill20>
+  
+</LanguageData>
